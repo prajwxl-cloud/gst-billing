@@ -1,0 +1,11 @@
+{
+  "name": "gst-billing-system",
+  "version": "1.0.0",
+  "description": "GST Billing & Invoice Management System for Indian Small Businesses",
+  "scripts": {
+    "install:backend": "cd backend && npm install",
+    "seed": "cd backend && node seed.js",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev"
+  }
+}
